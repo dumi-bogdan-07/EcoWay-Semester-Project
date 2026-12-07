@@ -1,0 +1,11 @@
+@startuml
+class RouteInputProcessor <<static>> {
+    - <<const>> MinDistance : double = 1
+    - <<const>> MaxDistance : double = 50
+    - <<const>> MinModeCount : int = 2
+    + {static} GetValidDistance() : double
+    + {static} GetValidTransportMode() : string[]
+    + {static} GetFilter() : string
+    + {static} AskUseDefaultValues() : bool
+}
+@enduml

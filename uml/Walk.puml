@@ -1,0 +1,8 @@
+@startuml
+class Walk {
+    - <<const>> DefaultSpeed : double = 4.5
+    + Walk()
+    + Walk(avgSpeed:double)
+}
+Vehicle <|-- Walk
+@enduml

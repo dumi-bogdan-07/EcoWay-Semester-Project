@@ -7,8 +7,10 @@ class Car : Vehicle
     private const double DefaultCO2 = 0.15;          // kg CO2 per km, average of Euro4 and Euro5 cars
     private const double DefaultConsumption = 15.8;  // km/L, average of Euro4/Euro5, gas and diesel engines
     private const double DefaultGasPrice = 18.2;     // DKK/L, rough average of 17.88 (gas) and 19.4 (diesel)
-    private const double MinConsumption = 1;         // km/L, also prevents dividing by zero
-    private const double MaxConsumption = 100;      // km/L
+
+    // public because the GUI validates against them
+    public const double MinConsumption = 1;         // km/L, also prevents dividing by zero
+    public const double MaxConsumption = 100;      // km/L
 
     private double AverageGasPrice;
     private double AverageConsumption;

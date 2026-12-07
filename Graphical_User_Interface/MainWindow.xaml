@@ -120,7 +120,7 @@
         <TextBlock Text=" "/>
         <StackPanel Style="{StaticResource FieldGroup}">
             <TextBlock Text="Length of journey (km)" Style="{StaticResource FieldLabel}"/>
-            <TextBox x:Name="txtDistance" Tag="Insert a value between 1 and 50 kilometers" Style="{StaticResource FieldBox}"/>
+            <TextBox x:Name="txtDistance" TextChanged="txtDistance_TextChanged" Tag="Insert a value between 1 and 50 kilometers" Style="{StaticResource FieldBox}"/>
         </StackPanel>
         <UniformGrid Columns="4" Margin="-6,8,-6,0">
             <!-- CHANGE 3: CheckBox, no GroupName, no IsChecked default, shared Checked/Unchecked handler -->

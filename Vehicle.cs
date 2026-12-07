@@ -2,10 +2,10 @@ namespace VehicleClass;
 
 public abstract class Vehicle{
 
-    protected const double MinSpeed = 1;        // km/h, also prevents dividing by zero
-    protected const double MaxSpeed = 200;      // km/h
-    protected const double MaxPrice = 500;      // DKK
-    protected const double MaxCO2 = 5;          // kg/km
+    public const double MinSpeed = 1;        // km/h, also prevents dividing by zero
+    public const double MaxSpeed = 200;      // km/h
+    public const double MaxPrice = 500;      // DKK
+    public const double MaxCO2 = 5;          // kg/km
 
     // public to read, but only set inside the class (encapsulation !!)
     public string Name { get; }
