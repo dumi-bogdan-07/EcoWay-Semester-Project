@@ -95,7 +95,8 @@
                                 <Grid>
                                     <ScrollViewer x:Name="PART_ContentHost" Margin="8,0"
                                                   VerticalAlignment="Center"/>
-                                    <TextBlock x:Name="Hint" Text="{TemplateBinding Tag}"
+                                    <TextBlock x:Name="Hint"
+                                               Text="{Binding Tag, RelativeSource={RelativeSource TemplatedParent}}"
                                                Foreground="#A3ADA7" FontStyle="Italic"
                                                Margin="10,0" VerticalAlignment="Center"
                                                IsHitTestVisible="False" Visibility="Collapsed"/>
@@ -214,22 +215,22 @@
                             <StackPanel Style="{StaticResource FieldGroup}">
                                 <TextBlock Text="CO₂ emission (kg/km)" Style="{StaticResource FieldLabel}"/>
                                 <TextBox x:Name="txtCarCo2" Style="{StaticResource FieldBox}"
-                                         Tag="Default Value: 120"/>
+                                         Tag="{Binding Car.CO2Emission, Mode=OneWay, StringFormat='Default Value: {0}'}"/>
                             </StackPanel>
                             <StackPanel Style="{StaticResource FieldGroup}">
                                 <TextBlock Text="Speed (km/h)" Style="{StaticResource FieldLabel}"/>
                                 <TextBox x:Name="txtCarSpeed" Style="{StaticResource FieldBox}"
-                                         Tag="Default Value: 50"/>
+                                         Tag="{Binding Car.AvgSpeed, Mode=OneWay, StringFormat='Default Value: {0}'}"/>
                             </StackPanel>
                             <StackPanel Style="{StaticResource FieldGroup}">
                                 <TextBlock Text="Engine consumption (km/L)" Style="{StaticResource FieldLabel}"/>
                                 <TextBox x:Name="txtCarConsumption" Style="{StaticResource FieldBox}"
-                                         Tag="Default Value: 6.5"/>
+                                         Tag="{Binding Car.AverageConsumption, Mode=OneWay, StringFormat='Default Value: {0}'}"/>
                             </StackPanel>
                             <StackPanel Style="{StaticResource FieldGroup}">
                                 <TextBlock Text="Fuel price (per litre)" Style="{StaticResource FieldLabel}"/>
                                 <TextBox x:Name="txtCarFuelPrice" Style="{StaticResource FieldBox}"
-                                         Tag="Default Value: 13.5"/>
+                                         Tag="{Binding Car.AverageGasPrice, Mode=OneWay, StringFormat='Default Value: {0}'}"/>
                             </StackPanel>
                         </UniformGrid>
                     </StackPanel>
@@ -244,17 +245,17 @@
                             <StackPanel Style="{StaticResource FieldGroup}">
                                 <TextBlock Text="CO₂ emission (kg/km)" Style="{StaticResource FieldLabel}"/>
                                 <TextBox x:Name="txtBusCo2" Style="{StaticResource FieldBox}"
-                                         Tag="Default Value: 70"/>
+                                         Tag="{Binding Bus.CO2Emission, Mode=OneWay, StringFormat='Default Value: {0}'}"/>
                             </StackPanel>
                             <StackPanel Style="{StaticResource FieldGroup}">
                                 <TextBlock Text="Speed (km/h)" Style="{StaticResource FieldLabel}"/>
                                 <TextBox x:Name="txtBusSpeed" Style="{StaticResource FieldBox}"
-                                         Tag="Default Value: 30"/>
+                                         Tag="{Binding Bus.AvgSpeed, Mode=OneWay, StringFormat='Default Value: {0}'}"/>
                             </StackPanel>
                             <StackPanel Style="{StaticResource FieldGroup}">
                                 <TextBlock Text="Ticket price (DKK)" Style="{StaticResource FieldLabel}"/>
                                 <TextBox x:Name="txtBusTicket" Style="{StaticResource FieldBox}"
-                                         Tag="Default Value: 20"/>
+                                         Tag="{Binding Bus.CityPrice, Mode=OneWay, StringFormat='Default Value: {0}'}"/>
                             </StackPanel>
                         </UniformGrid>
                     </StackPanel>
@@ -268,7 +269,7 @@
                         <StackPanel Style="{StaticResource FieldGroup}" HorizontalAlignment="Left" Width="260">
                             <TextBlock Text="Speed (km/h)" Style="{StaticResource FieldLabel}"/>
                             <TextBox x:Name="txtBikeSpeed" Style="{StaticResource FieldBox}"
-                                     Tag="Default Value: 15"/>
+                                     Tag="{Binding Bike.AvgSpeed, Mode=OneWay, StringFormat='Default Value: {0}'}"/>
                         </StackPanel>
                         <TextBlock Text="🌿 This method does not emit CO₂ gas!" FontSize="13" FontWeight="SemiBold"
                                    Foreground="#2E9E5B" Margin="8,0,0,14"/>
@@ -283,7 +284,7 @@
                         <StackPanel Style="{StaticResource FieldGroup}" HorizontalAlignment="Left" Width="260">
                             <TextBlock Text="Speed (km/h)" Style="{StaticResource FieldLabel}"/>
                             <TextBox x:Name="txtWalkSpeed" Style="{StaticResource FieldBox}"
-                                     Tag="Default Value: 5"/>
+                                     Tag="{Binding Walk.AvgSpeed, Mode=OneWay, StringFormat='Default Value: {0}'}"/>
                         </StackPanel>
                         <TextBlock Text="🌿 This method does not emit CO₂ gas!" FontSize="13" FontWeight="SemiBold"
                                    Foreground="#2E9E5B" Margin="8,0,0,14"/>
