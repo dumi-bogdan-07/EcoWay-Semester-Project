@@ -1,16 +1,15 @@
 using System.Text.Json;
 using System.IO;
-using System.Collections.Generic;
 
 namespace Transport.Data{
     public class VehicleDefaultsDto{
-        public double AvgSpeed { get; set; }
-        public double CO2Emission { get; set; }
-        public double AverageConsumption { get; set; }
-        public double AverageGasPrice { get; set; }
-        public double CityPrice { get; set; }
-        public double IntercityPrice { get; set; }
-        public double TripPrice { get; set; }
+        public double AvgSpeed { get; private set; }
+        public double CO2Emission { get; private set; }
+        public double AverageConsumption { get; private set; }
+        public double AverageGasPrice { get; private set; }
+        public double CityPrice { get; private set; }
+        public double IntercityPrice { get; private set; }
+        public double TripPrice { get; private set; }
     }
     public class VehicleRepository{
         private const string FilePath = "DefaultValues.json";

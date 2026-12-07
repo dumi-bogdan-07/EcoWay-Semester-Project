@@ -1,4 +1,3 @@
-using FirstSemesterProject.Graphical_User_Interface;
 public static class RouteInputProcessor
 {
     // distance constants public because they're used by the GUI

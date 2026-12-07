@@ -1,15 +1,14 @@
 namespace VehicleClass;
-using FirstSemesterProject.Graphical_User_Interface;
 
 class Bus : Vehicle
 {
     // default values
-    private const double DefaultSpeed = 30;               // km/h, low because of bus stops
-    private const double DefaultCO2 = 1.1;                // kg CO2 per km for the whole bus (Sonderborg buses run on biogas)
-    private const double DefaultCityPrice = 20.83;        // DKK, average adult/child/Rejsekort ticket within Sonderborg
-    private const double DefaultIntercityPrice = 32.67;   // DKK, average intercity ticket, e.g. Graasten-Sonderborg
-    private const double CityTripMaxKm = 7;               // max trip length for a city ticket
-    private const int PassengersPerBus = 55;              // used to get one person's share of the emissions
+    public const double DefaultSpeed = 30;               // km/h, low because of bus stops
+    public const double DefaultCO2 = 1.1;                // kg CO2 per km for the whole bus (Sonderborg buses run on biogas)
+    public const double DefaultCityPrice = 20.83;        // DKK, average adult/child/Rejsekort ticket within Sonderborg
+    public const double DefaultIntercityPrice = 32.67;   // DKK, average intercity ticket, e.g. Graasten-Sonderborg
+    public const double CityTripMaxKm = 7;               // max trip length for a city ticket
+    public const int PassengersPerBus = 55;              // used to get one person's share of the emissions
 
     private double CityPrice;
     private double IntercityPrice;

@@ -1,12 +1,11 @@
 namespace VehicleClass;
-using FirstSemesterProject.Graphical_User_Interface;
 
 class Car : Vehicle
 {
-    private const double DefaultSpeed = 40;          // km/h
-    private const double DefaultCO2 = 0.15;          // kg CO2 per km, average of Euro4 and Euro5 cars
-    private const double DefaultConsumption = 15.8;  // km/L, average of Euro4/Euro5, gas and diesel engines
-    private const double DefaultGasPrice = 18.2;     // DKK/L, rough average of 17.88 (gas) and 19.4 (diesel)
+    public const double DefaultSpeed = 40;          // km/h
+    public const double DefaultCO2 = 0.15;          // kg CO2 per km, average of Euro4 and Euro5 cars
+    public const double DefaultConsumption = 15.8;  // km/L, average of Euro4/Euro5, gas and diesel engines
+    public const double DefaultGasPrice = 18.2;     // DKK/L, rough average of 17.88 (gas) and 19.4 (diesel)
 
     // public because the GUI validates against them
     public const double MinConsumption = 1;         // km/L, also prevents dividing by zero

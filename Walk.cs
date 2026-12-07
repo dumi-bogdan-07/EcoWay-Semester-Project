@@ -1,9 +1,8 @@
 namespace VehicleClass;
-using FirstSemesterProject.Graphical_User_Interface;
 
 class Walk : Vehicle
 {
-    private const double DefaultSpeed = 4.5; // km/h
+    public const double DefaultSpeed = 4.5; // km/h
 
     // constructor for default values
     public Walk() : this(DefaultSpeed)

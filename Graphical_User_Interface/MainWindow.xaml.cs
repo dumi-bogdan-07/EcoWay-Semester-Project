@@ -1,6 +1,5 @@
 ﻿namespace FirstSemesterProject.Graphical_User_Interface;
 
-using System.Formats.Asn1;
 using System.Globalization;
 using System.Linq;
 using System.Windows;
@@ -8,7 +7,7 @@ using System.Windows.Controls;
 using FirstSemesterProject.Data_Layer;
 using VehicleClass;
 
-public partial class MainWindow : System.Windows.Window
+public partial class MainWindow : Window
 {
 
     public MainWindow()
@@ -17,11 +16,7 @@ public partial class MainWindow : System.Windows.Window
         defaults = DefaultValues.Load();
         DataContext = defaults;
     }
-    
-    // The averages. Keep them in sync with the gray hints (the Tag="Average: ..." values in the XAML file please 🙏).
-    private const double AvgCarCo2 = 120, AvgCarSpeed = 50, AvgCarConsumption = 6.5, AvgCarFuelPrice = 13.50;
-    private const double AvgBusCo2 = 70, AvgBusSpeed = 30, AvgBusTicket = 20;
-    private const double AvgBikeSpeed = 15, AvgWalkSpeed = 5;
+
     private DefaultValues defaults;
 
     // Fires whenever any of the 4 checkboxes is ticked/unticked
