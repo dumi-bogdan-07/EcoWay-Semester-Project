@@ -12,8 +12,8 @@
     <Folder Include="Graphical_User_Interface\" />
   </ItemGroup>
     
-<!-- tells the build system to treat DefaultValues.json as a file that must travel with the app -->    
-  <ItemGroup>
+<!-- tells the build system to treat DefaultValues.json as a file that must travel with the app -->
+    <ItemGroup>
       <None Update="DefaultValues.json">
           <CopyToOutputDirectory>PreserveNewest</CopyToOutputDirectory>
       </None>
