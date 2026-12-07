@@ -82,6 +82,13 @@ public partial class MainWindow : System.Windows.Window
         return true;
     }
     
+    private string GetSelectedFilter()
+    {
+        if (rbFilterCo2?.IsChecked == true) return "co2";
+        if (rbFilterCost?.IsChecked == true) return "cost";
+        return "time";
+    }
+    
     private void btnCalculate_Click(object sender, RoutedEventArgs e)
     {
         if (!TryGetDistance(out double km)) return;   // km = journey length for all the calculations below
@@ -125,7 +132,7 @@ public partial class MainWindow : System.Windows.Window
             v.Calculate(km);
         }
 
-        string filter = "time";   // temporary: replaced by the radio buttons later
+        string filter = GetSelectedFilter();
         Vehicle best = GetBestVehicle(vehicles, filter);
 
         string text = "";
@@ -135,7 +142,7 @@ public partial class MainWindow : System.Windows.Window
         }
         text += $"\nBest by {filter}: {best.Name}";
         MessageBox.Show(text, "Results");
-        }
+    }
 
         private static string FormatTime(double hours)
         {

@@ -41,6 +41,38 @@
                 </Setter>
             </Style>
 
+            <!-- Mutually exclusive filter pill buttons below the transport cards -->
+            <Style x:Key="FilterPill" TargetType="RadioButton">
+                <Setter Property="GroupName" Value="FilterGroup"/>
+                <Setter Property="Margin" Value="0,0,10,0"/>
+                <Setter Property="Cursor" Value="Hand"/>
+                <Setter Property="FontSize" Value="13"/>
+                <Setter Property="FontWeight" Value="SemiBold"/>
+                <Setter Property="Template">
+                    <Setter.Value>
+                        <ControlTemplate TargetType="RadioButton">
+                            <Border x:Name="Pill" Background="White" BorderBrush="#CBD6CF"
+                                    BorderThickness="1.5" CornerRadius="8" Padding="14,7">
+                                <ContentPresenter HorizontalAlignment="Center" VerticalAlignment="Center"/>
+                            </Border>
+                            <ControlTemplate.Triggers>
+                                <Trigger Property="IsMouseOver" Value="True">
+                                    <Setter TargetName="Pill" Property="BorderBrush" Value="#8FD3A8"/>
+                                </Trigger>
+                                <Trigger Property="IsChecked" Value="True">
+                                    <Setter TargetName="Pill" Property="Background" Value="#E6F6EC"/>
+                                    <Setter TargetName="Pill" Property="BorderBrush" Value="#2E9E5B"/>
+                                    <Setter Property="Foreground" Value="#1E6F3F"/>
+                                </Trigger>
+                                <Trigger Property="IsChecked" Value="False">
+                                    <Setter Property="Foreground" Value="#24332B"/>
+                                </Trigger>
+                            </ControlTemplate.Triggers>
+                        </ControlTemplate>
+                    </Setter.Value>
+                </Setter>
+            </Style>
+
             <Style x:Key="FieldLabel" TargetType="TextBlock">
                 <Setter Property="FontSize" Value="12"/>
                 <Setter Property="FontWeight" Value="SemiBold"/>
@@ -51,6 +83,8 @@
             <!-- CHANGE 2: TextBox with a grey hint. The hint text comes from the Tag property -->
             <Style x:Key="FieldBox" TargetType="TextBox">
                 <Setter Property="Height" Value="36"/>
+                <Setter Property="Width" Value="190"/>
+                <Setter Property="HorizontalAlignment" Value="Left"/>
                 <Setter Property="FontSize" Value="14"/>
                 <Setter Property="Margin" Value="0,0,0,14"/>
                 <Setter Property="Template">
@@ -154,6 +188,16 @@
                     </StackPanel>
                 </CheckBox>
             </UniformGrid>
+
+            <!-- Filter radio buttons below the vehicle options -->
+            <StackPanel Margin="6,14,0,2">
+                <TextBlock Text="Prioritize best option by" Style="{StaticResource FieldLabel}"/>
+                <StackPanel Orientation="Horizontal" Margin="0,2,0,0">
+                    <RadioButton x:Name="rbFilterTime" Content="Time" Style="{StaticResource FilterPill}" IsChecked="True"/>
+                    <RadioButton x:Name="rbFilterCo2" Content="CO2" Style="{StaticResource FilterPill}"/>
+                    <RadioButton x:Name="rbFilterCost" Content="Cost" Style="{StaticResource FilterPill}"/>
+                </StackPanel>
+            </StackPanel>
         </StackPanel>
 
         <!-- CHANGE 4: panels are now stacked vertically (not overlapped) inside a ScrollViewer,
