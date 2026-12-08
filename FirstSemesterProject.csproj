@@ -9,6 +9,9 @@
  </PropertyGroup>
 
   <ItemGroup>
+  	<None Update="Data_Layer\DefaultValues.json">
+      <CopyToOutputDirectory>PreserveNewest</CopyToOutputDirectory>
+    </None>
     <Folder Include="Graphical_User_Interface\" />
   </ItemGroup>
     

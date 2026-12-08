@@ -13,7 +13,7 @@
   },
   "Bike": {
     "AvgSpeed": 15,
-    "TotalCO2Emission": 0,
+    "CO2Emission": 0,
     "TripPrice": 0
   },
   "Walk": {

@@ -1,5 +1,6 @@
 ﻿using System.IO;
 using System.Text.Json;
+using System.Windows;
 
 namespace FirstSemesterProject.Data_Layer;
 
@@ -49,7 +50,7 @@ public class DefaultValues
 
     public static DefaultValues Load()
     {
-        var path = Path.Combine(AppContext.BaseDirectory, "DefaultValues.json");
+        var path = Path.Combine(AppContext.BaseDirectory, "Data_Layer", "DefaultValues.json");
         var json = File.ReadAllText(path);
         return JsonSerializer.Deserialize<DefaultValues>(json,
             new JsonSerializerOptions { PropertyNameCaseInsensitive = true }) ?? new();
