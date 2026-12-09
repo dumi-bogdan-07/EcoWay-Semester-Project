@@ -1,12 +1,10 @@
+using FirstSemesterProject.Data_Layer;
+
 namespace VehicleClass;
 
-class Bus : Vehicle
-{
-    // default values
-    public const double DefaultSpeed = 30;               // km/h, low because of bus stops
-    public const double DefaultCO2 = 1.1;                // kg CO2 per km for the whole bus (Sonderborg buses run on biogas)
-    public const double DefaultCityPrice = 20.83;        // DKK, average adult/child/Rejsekort ticket within Sonderborg
-    public const double DefaultIntercityPrice = 32.67;   // DKK, average intercity ticket, e.g. Graasten-Sonderborg
+class Bus : Vehicle{
+    private static readonly BusDefaults Defaults = DefaultValues.Load().Bus;
+    
     public const double CityTripMaxKm = 7;               // max trip length for a city ticket
     public const int PassengersPerBus = 55;              // used to get one person's share of the emissions
 
@@ -14,20 +12,16 @@ class Bus : Vehicle
     private double IntercityPrice;
 
     // constructor for default values
-    public Bus() : this(DefaultSpeed, DefaultCO2, DefaultCityPrice, DefaultIntercityPrice)
-    {
+    public Bus() : this(Defaults.AvgSpeed, Defaults.CO2Emission, Defaults.CityPrice, Defaults.IntercityPrice){
     }
 
     // constructor for user values
-    public Bus(double avgSpeed, double CO2Emission, double cityPrice, double intercityPrice)
-    : base("bus", avgSpeed, CO2Emission)
-    {
+    public Bus(double avgSpeed, double CO2Emission, double cityPrice, double intercityPrice) : base("bus", avgSpeed, CO2Emission){
         this.CityPrice = cityPrice;
         this.IntercityPrice = intercityPrice;
     }
 
-    public override void GetUserValues()
-    {
+    public override void GetUserValues(){
         base.GetUserValues(); // get speed from base class
 
         // get everything else needed
@@ -36,17 +30,14 @@ class Bus : Vehicle
         IntercityPrice = ExceptionHandler.GetDouble($"Enter intercity ticket price, for trips over {CityTripMaxKm} km (DKK, 0-{MaxPrice}):", 0, MaxPrice);
     }
 
-    protected override double CalculateCO2(double km)
-    {
+    protected override double CalculateCO2(double km){
         // one passenger's share of the whole bus's emissions
         return km * CO2Emission / PassengersPerBus;
     }
 
-    protected override double CalculatePrice(double km)
-    {
+    protected override double CalculatePrice(double km){
         // city ticket for short trips, intercity ticket for longer ones
-        if (km <= CityTripMaxKm)
-        {
+        if (km <= CityTripMaxKm){
             return CityPrice;
         }
         return IntercityPrice;

@@ -1,11 +1,9 @@
+using FirstSemesterProject.Data_Layer;
+
 namespace VehicleClass;
 
-class Car : Vehicle
-{
-    public const double DefaultSpeed = 40;          // km/h
-    public const double DefaultCO2 = 0.15;          // kg CO2 per km, average of Euro4 and Euro5 cars
-    public const double DefaultConsumption = 15.8;  // km/L, average of Euro4/Euro5, gas and diesel engines
-    public const double DefaultGasPrice = 18.2;     // DKK/L, rough average of 17.88 (gas) and 19.4 (diesel)
+class Car : Vehicle{
+    private static readonly CarDefaults Defaults = DefaultValues.Load().Car;
 
     // public because the GUI validates against them
     public const double MinConsumption = 1;         // km/L, also prevents dividing by zero
@@ -15,20 +13,16 @@ class Car : Vehicle
     private double AverageConsumption;
 
     // constructor for default values
-    public Car() : this(DefaultSpeed, DefaultCO2, DefaultConsumption, DefaultGasPrice)
-    {
+    public Car() : this(Defaults.AvgSpeed, Defaults.CO2Emission, Defaults.AverageConsumption, Defaults.AverageGasPrice){
     }
 
     // constructor for user values
-    public Car(double avgSpeed, double CO2Emission, double averageConsumption, double averageGasPrice)
-    : base("car", avgSpeed, CO2Emission)
-    {
+    public Car(double avgSpeed, double CO2Emission, double averageConsumption, double averageGasPrice) : base("car", avgSpeed, CO2Emission){
         this.AverageGasPrice = averageGasPrice;
         this.AverageConsumption = averageConsumption;
     }
 
-    public override void GetUserValues()
-    {
+    public override void GetUserValues(){
         base.GetUserValues(); // get speed from base class
 
         // get everything else needed
@@ -37,13 +31,11 @@ class Car : Vehicle
         AverageGasPrice = ExceptionHandler.GetDouble($"Enter gas price (DKK/L, 0-{MaxPrice}):", 0, MaxPrice);
     }
 
-    protected override double CalculateCO2(double km)
-    {
+    protected override double CalculateCO2(double km){
         return km * CO2Emission;
     }
 
-    protected override double CalculatePrice(double km)
-    {
+    protected override double CalculatePrice(double km){
         return km / AverageConsumption * AverageGasPrice;
     }
 }

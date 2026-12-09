@@ -23,8 +23,7 @@ public abstract class Vehicle{
         this.CO2Emission = CO2Emission;
     }
 
-    public virtual void GetUserValues()
-    {
+    public virtual void GetUserValues(){
         // all vehicles share avgSpeed, so it's here
         AvgSpeed = ExceptionHandler.GetDouble($"Enter average {Name} speed (km/h, {MinSpeed}-{MaxSpeed}):", MinSpeed, MaxSpeed);
     }
