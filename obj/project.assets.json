@@ -8,24 +8,26 @@
     "net10.0-windows": []
   },
   "packageFolders": {
-    "C:\\Users\\Marchello\\.nuget\\packages\\": {}
+    "C:\\Users\\V3607\\.nuget\\packages\\": {}
   },
   "project": {
     "version": "1.0.0",
     "restore": {
-      "projectUniqueName": "C:\\Users\\Marchello\\Desktop\\Semester Project\\Project\\EcoWay-Semester-Project\\FirstSemesterProject.csproj",
+      "projectUniqueName": "C:\\Users\\V3607\\Desktop\\OOP\\Git\\EcoWay-Semester-Project\\FirstSemesterProject.csproj",
       "projectName": "FirstSemesterProject",
-      "projectPath": "C:\\Users\\Marchello\\Desktop\\Semester Project\\Project\\EcoWay-Semester-Project\\FirstSemesterProject.csproj",
-      "packagesPath": "C:\\Users\\Marchello\\.nuget\\packages\\",
-      "outputPath": "C:\\Users\\Marchello\\Desktop\\Semester Project\\Project\\EcoWay-Semester-Project\\obj\\",
+      "projectPath": "C:\\Users\\V3607\\Desktop\\OOP\\Git\\EcoWay-Semester-Project\\FirstSemesterProject.csproj",
+      "packagesPath": "C:\\Users\\V3607\\.nuget\\packages\\",
+      "outputPath": "C:\\Users\\V3607\\Desktop\\OOP\\Git\\EcoWay-Semester-Project\\obj\\",
       "projectStyle": "PackageReference",
       "configFilePaths": [
-        "C:\\Users\\Marchello\\AppData\\Roaming\\NuGet\\NuGet.Config"
+        "C:\\Users\\V3607\\AppData\\Roaming\\NuGet\\NuGet.Config",
+        "C:\\Program Files (x86)\\NuGet\\Config\\Microsoft.VisualStudio.Offline.config"
       ],
       "originalTargetFrameworks": [
         "net10.0-windows"
       ],
       "sources": {
+        "C:\\Program Files (x86)\\Microsoft SDKs\\NuGetPackages\\": {},
         "https://api.nuget.org/v3/index.json": {}
       },
       "frameworks": {

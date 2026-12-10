@@ -136,7 +136,8 @@ public partial class MainWindow : Window
             text += $"{v.Name}: {FormatTime(v.Time)} | {v.TotalCO2Emission:0.00} kg CO₂ | {v.TripPrice:0.00} DKK\n";
         }
         text += $"\nBest by {filter}: {best.Name}";
-        MessageBox.Show(text, "Results");
+        ResultsWindow resultsWindow = new ResultsWindow(vehicles, best, filter);
+        resultsWindow.ShowDialog();
     }
 
         private static string FormatTime(double hours)

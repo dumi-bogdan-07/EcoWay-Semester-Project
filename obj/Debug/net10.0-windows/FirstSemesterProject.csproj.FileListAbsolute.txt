@@ -20,3 +20,28 @@ C:\Users\Marchello\Desktop\Semester Project\Project\EcoWay-Semester-Project\obj\
 C:\Users\Marchello\Desktop\Semester Project\Project\EcoWay-Semester-Project\obj\Debug\net10.0-windows\FirstSemesterProject.genruntimeconfig.cache
 C:\Users\Marchello\Desktop\Semester Project\Project\EcoWay-Semester-Project\obj\Debug\net10.0-windows\ref\FirstSemesterProject.dll
 C:\Users\Marchello\Desktop\Semester Project\Project\EcoWay-Semester-Project\bin\Debug\net10.0-windows\Data_Layer\DefaultValues.json
+C:\Users\V3607\Desktop\OOP\Git\EcoWay-Semester-Project\bin\Debug\net10.0-windows\Data_Layer\DefaultValues.json
+C:\Users\V3607\Desktop\OOP\Git\EcoWay-Semester-Project\bin\Debug\net10.0-windows\FirstSemesterProject.exe
+C:\Users\V3607\Desktop\OOP\Git\EcoWay-Semester-Project\bin\Debug\net10.0-windows\FirstSemesterProject.deps.json
+C:\Users\V3607\Desktop\OOP\Git\EcoWay-Semester-Project\bin\Debug\net10.0-windows\FirstSemesterProject.runtimeconfig.json
+C:\Users\V3607\Desktop\OOP\Git\EcoWay-Semester-Project\bin\Debug\net10.0-windows\FirstSemesterProject.dll
+C:\Users\V3607\Desktop\OOP\Git\EcoWay-Semester-Project\bin\Debug\net10.0-windows\FirstSemesterProject.pdb
+C:\Users\V3607\Desktop\OOP\Git\EcoWay-Semester-Project\obj\Debug\net10.0-windows\Graphical_User_Interface\App.baml
+C:\Users\V3607\Desktop\OOP\Git\EcoWay-Semester-Project\obj\Debug\net10.0-windows\Graphical_User_Interface\MainWindow.baml
+C:\Users\V3607\Desktop\OOP\Git\EcoWay-Semester-Project\obj\Debug\net10.0-windows\Graphical_User_Interface\App.g.cs
+C:\Users\V3607\Desktop\OOP\Git\EcoWay-Semester-Project\obj\Debug\net10.0-windows\Graphical_User_Interface\MainWindow.g.cs
+C:\Users\V3607\Desktop\OOP\Git\EcoWay-Semester-Project\obj\Debug\net10.0-windows\FirstSemesterProject_MarkupCompile.cache
+C:\Users\V3607\Desktop\OOP\Git\EcoWay-Semester-Project\obj\Debug\net10.0-windows\FirstSemesterProject.g.resources
+C:\Users\V3607\Desktop\OOP\Git\EcoWay-Semester-Project\obj\Debug\net10.0-windows\FirstSemesterProject.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\V3607\Desktop\OOP\Git\EcoWay-Semester-Project\obj\Debug\net10.0-windows\FirstSemesterProject.AssemblyInfoInputs.cache
+C:\Users\V3607\Desktop\OOP\Git\EcoWay-Semester-Project\obj\Debug\net10.0-windows\FirstSemesterProject.AssemblyInfo.cs
+C:\Users\V3607\Desktop\OOP\Git\EcoWay-Semester-Project\obj\Debug\net10.0-windows\FirstSemesterProject.csproj.CoreCompileInputs.cache
+C:\Users\V3607\Desktop\OOP\Git\EcoWay-Semester-Project\obj\Debug\net10.0-windows\FirstSemesterProject.sourcelink.json
+C:\Users\V3607\Desktop\OOP\Git\EcoWay-Semester-Project\obj\Debug\net10.0-windows\FirstSemesterProject.dll
+C:\Users\V3607\Desktop\OOP\Git\EcoWay-Semester-Project\obj\Debug\net10.0-windows\refint\FirstSemesterProject.dll
+C:\Users\V3607\Desktop\OOP\Git\EcoWay-Semester-Project\obj\Debug\net10.0-windows\FirstSemesterProject.pdb
+C:\Users\V3607\Desktop\OOP\Git\EcoWay-Semester-Project\obj\Debug\net10.0-windows\FirstSemesterProject.genruntimeconfig.cache
+C:\Users\V3607\Desktop\OOP\Git\EcoWay-Semester-Project\obj\Debug\net10.0-windows\ref\FirstSemesterProject.dll
+C:\Users\V3607\Desktop\OOP\Git\EcoWay-Semester-Project\obj\Debug\net10.0-windows\Graphical_User_Interface\ResultsWindow.baml
+C:\Users\V3607\Desktop\OOP\Git\EcoWay-Semester-Project\obj\Debug\net10.0-windows\Graphical_User_Interface\ResultsWindow.g.cs
+C:\Users\V3607\Desktop\OOP\Git\EcoWay-Semester-Project\obj\Debug\net10.0-windows\FirstSem.3154D1DB.Up2Date
