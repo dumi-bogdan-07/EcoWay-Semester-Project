@@ -10,10 +10,10 @@ public class Program{
         app.InitializeComponent();
         app.Run();
             
-            double distance = RouteInputProcessor.GetValidDistance();
-            string[] chosenModes = RouteInputProcessor.GetValidTransportMode();
-            string chosenFilter = RouteInputProcessor.GetFilter();
-            bool useDefaults = RouteInputProcessor.AskUseDefaultValues();
+            // double distance = RouteInputProcessor.GetValidDistance();
+            // string[] chosenModes = RouteInputProcessor.GetValidTransportMode();
+            // string chosenFilter = RouteInputProcessor.GetFilter();
+            // bool useDefaults = RouteInputProcessor.AskUseDefaultValues();
 
             // // The transport modes selected by the user are stored in a list called chosenModes
             // GetTransportComparison(distance, chosenModes, chosenFilter, useDefaults);
