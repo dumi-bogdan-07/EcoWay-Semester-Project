@@ -1,7 +1,7 @@
 {
   "Car": {
     "AvgSpeed": 40,
-    "CO2Emission": 0.15,
+    "CO2Emission": 0.11,
     "AverageGasPrice": 18.2,
     "AverageConsumption": 15.8
   },
