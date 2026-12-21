@@ -1,27 +1,29 @@
 {
   "format": 1,
   "restore": {
-    "C:\\Users\\V3607\\Desktop\\OOP\\Git\\EcoWay-Semester-Project\\FirstSemesterProject.csproj": {}
+    "C:\\Users\\NOSHT\\Documents\\!!! UNI\\EcoWay\\EcoWay-Semester-Project\\FirstSemesterProject.csproj": {}
   },
   "projects": {
-    "C:\\Users\\V3607\\Desktop\\OOP\\Git\\EcoWay-Semester-Project\\FirstSemesterProject.csproj": {
+    "C:\\Users\\NOSHT\\Documents\\!!! UNI\\EcoWay\\EcoWay-Semester-Project\\FirstSemesterProject.csproj": {
       "version": "1.0.0",
       "restore": {
-        "projectUniqueName": "C:\\Users\\V3607\\Desktop\\OOP\\Git\\EcoWay-Semester-Project\\FirstSemesterProject.csproj",
+        "projectUniqueName": "C:\\Users\\NOSHT\\Documents\\!!! UNI\\EcoWay\\EcoWay-Semester-Project\\FirstSemesterProject.csproj",
         "projectName": "FirstSemesterProject",
-        "projectPath": "C:\\Users\\V3607\\Desktop\\OOP\\Git\\EcoWay-Semester-Project\\FirstSemesterProject.csproj",
-        "packagesPath": "C:\\Users\\V3607\\.nuget\\packages\\",
-        "outputPath": "C:\\Users\\V3607\\Desktop\\OOP\\Git\\EcoWay-Semester-Project\\obj\\",
+        "projectPath": "C:\\Users\\NOSHT\\Documents\\!!! UNI\\EcoWay\\EcoWay-Semester-Project\\FirstSemesterProject.csproj",
+        "packagesPath": "C:\\Users\\NOSHT\\.nuget\\packages\\",
+        "outputPath": "C:\\Users\\NOSHT\\Documents\\!!! UNI\\EcoWay\\EcoWay-Semester-Project\\obj\\",
         "projectStyle": "PackageReference",
+        "fallbackFolders": [
+          "C:\\Program Files (x86)\\Microsoft Visual Studio\\Shared\\NuGetPackages"
+        ],
         "configFilePaths": [
-          "C:\\Users\\V3607\\AppData\\Roaming\\NuGet\\NuGet.Config",
-          "C:\\Program Files (x86)\\NuGet\\Config\\Microsoft.VisualStudio.Offline.config"
+          "C:\\Users\\NOSHT\\AppData\\Roaming\\NuGet\\NuGet.Config",
+          "C:\\Program Files (x86)\\NuGet\\Config\\Microsoft.VisualStudio.FallbackLocation.config"
         ],
         "originalTargetFrameworks": [
           "net10.0-windows"
         ],
         "sources": {
-          "C:\\Program Files (x86)\\Microsoft SDKs\\NuGetPackages\\": {},
           "https://api.nuget.org/v3/index.json": {}
         },
         "frameworks": {
@@ -66,7 +68,7 @@
               "privateAssets": "none"
             }
           },
-          "runtimeIdentifierGraphPath": "C:\\Program Files\\dotnet\\sdk\\10.0.401/PortableRuntimeIdentifierGraph.json",
+          "runtimeIdentifierGraphPath": "C:\\Program Files\\dotnet\\sdk\\10.0.400/PortableRuntimeIdentifierGraph.json",
           "packagesToPrune": {
             "Microsoft.CSharp": "(,4.7.32767]",
             "Microsoft.VisualBasic": "(,10.4.32767]",

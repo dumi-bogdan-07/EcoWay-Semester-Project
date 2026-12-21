@@ -68,7 +68,7 @@ public partial class MainWindow : Window
             return false;
         }
 
-        if (value < min || value > max)
+        if (double.IsNaN(value) || value < min || value > max)
         {
             MessageBox.Show($"{fieldName}: please enter a number between {min} and {max}.", "Invalid input");
             return false;
