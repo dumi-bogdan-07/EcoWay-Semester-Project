@@ -27,9 +27,8 @@ public partial class MainWindow : Window
 
     // Valid distance = a number between 1 and 50 (matches the hint in the XAML)
     private bool TryGetDistance(out double km) =>
-        double.TryParse(txtDistance.Text, NumberStyles.Float, CultureInfo.InvariantCulture, out km)
+        double.TryParse(txtDistance.Text.Replace(',', '.'), NumberStyles.Float, CultureInfo.InvariantCulture, out km)
         && km >= 1 && km <= 50;
-
     private void UpdateUiState()
     {
         // These events can fire while InitializeComponent is still building the window
