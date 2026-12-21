@@ -1,0 +1,18 @@
+@startuml
+class Bus {
+    - <<const>> DefaultSpeed : double = 30
+    - <<const>> DefaultCO2 : double = 1.1
+    - <<const>> DefaultCityPrice : double = 20.83
+    - <<const>> DefaultIntercityPrice : double = 32.67
+    - <<const>> CityTripMaxKm : double = 7
+    - <<const>> PassengersPerBus : int = 55
+    - cityPrice : double
+    - intercityPrice : double
+    + Bus()
+    + Bus(avgSpeed:double, CO2Emission:double, cityPrice:double, intercityPrice:double)
+    + <<override>> GetUserValues() : void
+    # <<override>> CalculateCO2(km:double) : double
+    # <<override>> CalculatePrice(km:double) : double
+}
+Vehicle <|-- Bus
+@enduml

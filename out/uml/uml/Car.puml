@@ -1,0 +1,18 @@
+@startuml
+class Car {
+    - <<const>> DefaultSpeed : double = 40
+    - <<const>> DefaultCO2 : double = 0.15
+    - <<const>> DefaultConsumption : double = 15.8
+    - <<const>> DefaultGasPrice : double = 18.2
+    - <<const>> MinConsumption : double = 1
+    - <<const>> MaxConsumption : double = 100
+    - averageGasPrice : double
+    - averageConsumption : double
+    + Car()
+    + Car(avgSpeed:double, CO2Emission:double, averageConsumption:double, averageGasPrice:double)
+    + <<override>> GetUserValues() : void
+    # <<override>> CalculateCO2(km:double) : double
+    # <<override>> CalculatePrice(km:double) : double
+}
+Vehicle <|-- Car
+@enduml

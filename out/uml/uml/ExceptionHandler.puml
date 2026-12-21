@@ -1,0 +1,6 @@
+@startuml
+class ExceptionHandler <<static>> {
+    + {static} GetDouble(prompt:string, minValue:double, maxValue:double) : double
+    + {static} GetInt(prompt:string, minValue:int, maxValue:int) : int
+}
+@enduml

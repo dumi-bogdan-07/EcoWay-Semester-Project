@@ -1,7 +1,8 @@
 public static class RouteInputProcessor
 {
-    private const double MinDistance = 1;
-    private const double MaxDistance = 50;
+    // distance constants public because they're used by the GUI
+    public const double MinDistance = 1;
+    public const double MaxDistance = 50;
     private const int MinModeCount = 2;
 
     // no MaxModeCount because we have validModes.Length

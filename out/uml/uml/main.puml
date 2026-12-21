@@ -1,0 +1,10 @@
+@startuml
+class Program {
+    + {static} Main() : void
+    - {static} DoTimeFormatting(time:double) : string
+    - {static} GetTransportComparison(distance_val:double, chosenModes_val:string[], chosenFilter:string, useDefaults:bool) : void
+    - {static} GetBest_Vehicle(vehicles:Vehicle[], chosenFilter:string) : Vehicle
+    - {static} PrintFilter(bestVehicle:Vehicle, chosenFilter:string) : void
+    - {static} Continue() : bool
+}
+@enduml

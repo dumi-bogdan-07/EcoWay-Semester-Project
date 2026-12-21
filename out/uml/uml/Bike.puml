@@ -1,0 +1,8 @@
+@startuml
+class Bike {
+    - <<const>> DefaultSpeed : double = 15
+    + Bike()
+    + Bike(avgSpeed:double)
+}
+Vehicle <|-- Bike
+@enduml

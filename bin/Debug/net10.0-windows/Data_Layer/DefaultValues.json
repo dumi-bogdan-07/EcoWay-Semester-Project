@@ -1,0 +1,24 @@
+{
+  "Car": {
+    "AvgSpeed": 40,
+    "CO2Emission": 0.15,
+    "AverageGasPrice": 18.2,
+    "AverageConsumption": 15.8
+  },
+  "Bus": {
+    "AvgSpeed": 30,
+    "CO2Emission": 1.1,
+    "CityPrice": 20.83,
+    "IntercityPrice": 32.67
+  },
+  "Bike": {
+    "AvgSpeed": 15,
+    "CO2Emission": 0,
+    "TripPrice": 0
+  },
+  "Walk": {
+    "AvgSpeed": 4.5,
+    "CO2Emission": 0,
+    "TripPrice": 0
+  }
+}

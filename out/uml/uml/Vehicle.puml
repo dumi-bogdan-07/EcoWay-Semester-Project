@@ -1,0 +1,19 @@
+@startuml
+abstract class Vehicle {
+    # <<const>> MinSpeed : double = 1
+    # <<const>> MaxSpeed : double = 200
+    # <<const>> MaxPrice : double = 500
+    # <<const>> MaxCO2 : double = 5
+    + Name : string <<get>>
+    + Time : double <<get>>
+    + TotalCO2Emission : double <<get>>
+    + TripPrice : double <<get>>
+    # AvgSpeed : double <<get>> <<set>>
+    # CO2Emission : double <<get>> <<set>>
+    # Vehicle(name:string, avgSpeed:double, CO2Emission:double)
+    + <<virtual>> GetUserValues() : void
+    + Calculate(km:double) : void
+    # <<virtual>> CalculateCO2(km:double) : double
+    # <<virtual>> CalculatePrice(km:double) : double
+}
+@enduml

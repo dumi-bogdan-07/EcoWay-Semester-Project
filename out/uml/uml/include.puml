@@ -1,0 +1,84 @@
+@startuml
+class Bike {
+    - <<const>> DefaultSpeed : double = 15
+    + Bike()
+    + Bike(avgSpeed:double)
+}
+Vehicle <|-- Bike
+class Bus {
+    - <<const>> DefaultSpeed : double = 30
+    - <<const>> DefaultCO2 : double = 1.1
+    - <<const>> DefaultCityPrice : double = 20.83
+    - <<const>> DefaultIntercityPrice : double = 32.67
+    - <<const>> CityTripMaxKm : double = 7
+    - <<const>> PassengersPerBus : int = 55
+    - cityPrice : double
+    - intercityPrice : double
+    + Bus()
+    + Bus(avgSpeed:double, CO2Emission:double, cityPrice:double, intercityPrice:double)
+    + <<override>> GetUserValues() : void
+    # <<override>> CalculateCO2(km:double) : double
+    # <<override>> CalculatePrice(km:double) : double
+}
+Vehicle <|-- Bus
+class Car {
+    - <<const>> DefaultSpeed : double = 40
+    - <<const>> DefaultCO2 : double = 0.15
+    - <<const>> DefaultConsumption : double = 15.8
+    - <<const>> DefaultGasPrice : double = 18.2
+    - <<const>> MinConsumption : double = 1
+    - <<const>> MaxConsumption : double = 100
+    - averageGasPrice : double
+    - averageConsumption : double
+    + Car()
+    + Car(avgSpeed:double, CO2Emission:double, averageConsumption:double, averageGasPrice:double)
+    + <<override>> GetUserValues() : void
+    # <<override>> CalculateCO2(km:double) : double
+    # <<override>> CalculatePrice(km:double) : double
+}
+Vehicle <|-- Car
+class ExceptionHandler <<static>> {
+    + {static} GetDouble(prompt:string, minValue:double, maxValue:double) : double
+    + {static} GetInt(prompt:string, minValue:int, maxValue:int) : int
+}
+class Program {
+    + {static} Main() : void
+    - {static} DoTimeFormatting(time:double) : string
+    - {static} GetTransportComparison(distance_val:double, chosenModes_val:string[], chosenFilter:string, useDefaults:bool) : void
+    - {static} GetBest_Vehicle(vehicles:Vehicle[], chosenFilter:string) : Vehicle
+    - {static} PrintFilter(bestVehicle:Vehicle, chosenFilter:string) : void
+    - {static} Continue() : bool
+}
+class RouteInputProcessor <<static>> {
+    - <<const>> MinDistance : double = 1
+    - <<const>> MaxDistance : double = 50
+    - <<const>> MinModeCount : int = 2
+    + {static} GetValidDistance() : double
+    + {static} GetValidTransportMode() : string[]
+    + {static} GetFilter() : string
+    + {static} AskUseDefaultValues() : bool
+}
+abstract class Vehicle {
+    # <<const>> MinSpeed : double = 1
+    # <<const>> MaxSpeed : double = 200
+    # <<const>> MaxPrice : double = 500
+    # <<const>> MaxCO2 : double = 5
+    + Name : string <<get>>
+    + Time : double <<get>>
+    + TotalCO2Emission : double <<get>>
+    + TripPrice : double <<get>>
+    # AvgSpeed : double <<get>> <<set>>
+    # CO2Emission : double <<get>> <<set>>
+    # Vehicle(name:string, avgSpeed:double, CO2Emission:double)
+    + <<virtual>> GetUserValues() : void
+    + Calculate(km:double) : void
+    # <<virtual>> CalculateCO2(km:double) : double
+    # <<virtual>> CalculatePrice(km:double) : double
+}
+class Walk {
+    - <<const>> DefaultSpeed : double = 4.5
+    + Walk()
+    + Walk(avgSpeed:double)
+}
+Vehicle <|-- Walk
+@enduml
